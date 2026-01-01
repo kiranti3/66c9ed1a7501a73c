@@ -1,0 +1,34 @@
+[Script Info]
+Title: English (US)
+Original Script: rzpc  [http://www.crunchyroll.com/user/rzpc]
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+Timer: 0.0000
+WrapStyle: 0
+
+[V4+ Styles]
+Format: Name,Fontname,Fontsize,PrimaryColour,SecondaryColour,OutlineColour,BackColour,Bold,Italic,Underline,Strikeout,ScaleX,ScaleY,Spacing,Angle,BorderStyle,Outline,Shadow,Alignment,MarginL,MarginR,MarginV,Encoding
+Style: Default,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0018,0
+Style: Default - italics,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,2,0,2,0020,0020,0018,0
+Style: Default - flashback,Trebuchet MS,24,&H00F4ECEC,&H000000FF,&H00502300,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0018,0
+Style: Default - margin,Trebuchet MS,24,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,2,0,2,0020,0020,0008,0
+Style: Episode Title,Times New Roman,30,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,0030,0030,0300,0
+Style: SignA,Arial,24,&H00696ECC,&H000000FF,&H00060200,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0040,0040,0020,0
+Style: sign_83123_60_A_Moment_in_the_,Times New Roman,23,&H004636AF,&H000000FF,&H32000000,&H32000000,-1,0,0,0,100,100,0,0,1,2,2,3,0030,0030,0100,0
+Style: sign_36406_423_Missing,Arial,24,&H00F8F8F8,&H000000FF,&H00060200,&H004E4E4E,-1,0,0,0,100,100,0,0,1,2,4,8,0030,0030,0020,0
+Style: Mayo,Arial,24,&H00000000,&H000000FF,&H005139C3,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,0010,0010,0020,1
+Style: To protect her,Trebuchet MS,22,&H00FFFFFF,&H00E192C7,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,0010,0010,0020,1
+
+[Events]
+Format: Layer,Start,End,Style,Name,MarginL,MarginR,MarginV,Effect,Text
+Dialogue: 0,0:27:09.81,0:27:14.82,Episode Title,Title,0000,0000,0000,,{\fs40}A Reason to {\c&H6D6D6D&}Be{\c&HFFFFFF&}lieve
+
+

@@ -1,0 +1,418 @@
+[Script Info]
+Title: English (US)
+Original Translation: 
+Original Editing: 
+Original Timing: 
+Synch Point: 
+Script Updated By: 
+Update Details: 
+ScriptType: v4.00+
+Collisions: Normal
+PlayResX: 640
+PlayResY: 360
+WrapStyle: 0
+ScaledBorderAndShadow: yes
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Default,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Default - italics,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,-1,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Default - flashback,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Default - margin,Roboto Medium,26,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,0,0,0,0,100,100,0,0,1,1.3,0,2,20,20,23,0
+Style: Episode Title,Times New Roman,30,&H00FFFFFF,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,2,30,30,300,0
+Style: SignA,Arial,24,&H00696ECC,&H000000FF,&H00060200,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,40,40,20,0
+Style: sign_83123_60_A_Moment_in_the_,Times New Roman,23,&H004636AF,&H000000FF,&H32000000,&H32000000,-1,0,0,0,100,100,0,0,1,2,2,3,30,30,100,0
+Style: sign_36406_423_Missing,Arial,24,&H00F8F8F8,&H000000FF,&H00060200,&H004E4E4E,-1,0,0,0,100,100,0,0,1,2,4,8,30,30,20,0
+Style: Mayo,Arial,24,&H00000000,&H000000FF,&H005139C3,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,8,10,10,20,1
+Style: To protect her,Trebuchet MS,22,&H00FFFFFF,&H00E192C7,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,0,0,1,10,10,20,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:02.46,0:00:04.21,Default,Garfiel,0,0,0,,"Instead"?!
+Dialogue: 0,0:00:04.21,0:00:04.90,Default,Otto,0,0,0,,Yes.
+Dialogue: 0,0:00:05.20,0:00:06.52,Default,Garfiel,0,0,0,,Where's the old hag?
+Dialogue: 0,0:00:06.77,0:00:08.61,Default,Otto,0,0,0,,I couldn't foresee what would happen,
+Dialogue: 0,0:00:08.61,0:00:10.03,Default,,0,0,0,,so I had her go elsewhere.
+Dialogue: 0,0:00:10.29,0:00:13.53,Default,Garfiel,0,0,0,,And what the hell are you still doin' here?
+Dialogue: 0,0:00:13.53,0:00:16.16,Default,Garfiel,0,0,0,,You wanna "talk things over," but the \None you wanna talk to ain't even here!
+Dialogue: 0,0:00:16.39,0:00:17.68,Default,Otto,0,0,0,,That's true.
+Dialogue: 0,0:00:17.68,0:00:23.29,Default,Otto,0,0,0,,So I guess we'll just say I'm buying time so a \Ncertain boy and girl can be alone for a while.
+Dialogue: 0,0:00:24.49,0:00:26.00,Default,Garfiel,0,0,0,,Oh, really?!
+Dialogue: 0,0:00:29.25,0:00:32.38,Default,Garfiel,0,0,0,,You ain't got what it takes, small fry.
+Dialogue: 0,0:00:37.54,0:00:38.35,Default,Garfiel,0,0,0,,The stone—
+Dialogue: 0,0:00:43.62,0:00:44.92,Default,,0,0,0,,Damn it...
+Dialogue: 0,0:00:46.16,0:00:48.46,Default,Otto,0,0,0,,Is this what you're looking for?
+Dialogue: 0,0:00:49.60,0:00:54.16,Default,Otto,0,0,0,,A merchant always keeps one step ahead \Nto ascertain his chances of success,
+Dialogue: 0,0:00:54.58,0:00:55.82,Default,Otto,0,0,0,,and that's what I am.
+Dialogue: 0,0:00:56.12,0:00:57.49,Default,Garfiel,0,0,0,,You piece of...
+Dialogue: 0,0:00:59.52,0:01:03.12,Default,Otto,0,0,0,,I've never had very many human friends,
+Dialogue: 0,0:01:03.12,0:01:05.95,Default,Otto,0,0,0,,but I made lots of non-human \Nfriends instead.
+Dialogue: 0,0:01:07.09,0:01:09.32,Default,Otto,0,0,0,,The entire forest is against you now.
+Dialogue: 0,0:01:09.74,0:01:12.81,Default,Otto,0,0,0,,Enjoy this welcome from \Nthe zodda bugs first!
+Dialogue: 0,0:01:15.69,0:01:17.90,Default,Garfiel,0,0,0,,Damn it... Damn it!
+Dialogue: 0,0:01:17.90,0:01:20.01,Default,Garfiel,0,0,0,,Damn it!
+Dialogue: 0,0:01:31.80,0:01:34.11,Default - italics,Otto,0,0,0,,When I was a young boy,
+Dialogue: 0,0:01:34.11,0:01:36.28,Default - italics,Otto,0,0,0,,the world was a hellish cradle.
+Dialogue: 0,0:01:39.62,0:01:42.82,Default - italics,Otto,0,0,0,,No matter where I went, \NI heard endless voices,
+Dialogue: 0,0:01:42.82,0:01:45.75,Default - italics,Otto,0,0,0,,but had no idea what any \Nof them were saying.
+Dialogue: 0,0:01:46.72,0:01:51.53,Default - italics,Otto,0,0,0,,At that age, I had no way to know that \Nthis was the blessing I was born with,
+Dialogue: 0,0:01:51.53,0:01:54.22,Default - italics,Otto,0,0,0,,the "soul of language" divine protection.
+Dialogue: 0,0:01:55.22,0:01:56.61,Default - flashback,Bro,0,0,0,,Wait up!
+Dialogue: 0,0:02:00.27,0:02:02.14,Default - flashback,Mom,0,0,0,,Otto, what are you doing?
+Dialogue: 0,0:02:04.85,0:02:06.43,Default - flashback,Mom,0,0,0,,You're not going to play with them?
+Dialogue: 0,0:02:08.53,0:02:12.94,Default - italics,Otto,0,0,0,,My parents tried their hardest \Nto understand my abnormality,
+Dialogue: 0,0:02:13.50,0:02:18.20,Default - italics,Otto,0,0,0,,but any who don't have a divine \Nprotection can never understand.
+Dialogue: 0,0:02:35.14,0:02:37.08,Default - flashback,Bro,0,0,0,,Otto, try writing it.
+Dialogue: 0,0:02:43.86,0:02:46.73,Default - italics,Otto,0,0,0,,It was my brother, seven years my senior,
+Dialogue: 0,0:02:46.73,0:02:50.36,Default - italics,Otto,0,0,0,,who realized that written words might \Nbring about that understanding
+Dialogue: 0,0:02:50.36,0:02:52.17,Default - italics,Otto,0,0,0,,when spoken words couldn't.
+Dialogue: 0,0:03:16.09,0:03:17.42,Default - flashback,Mom,0,0,0,,Otto...
+Dialogue: 0,0:03:29.62,0:03:33.82,Default - italics,Otto,0,0,0,,That may have been the first time \NI'd cried out since I was born.
+Dialogue: 0,0:03:38.29,0:03:40.77,Default - italics,Otto,0,0,0,,Then when I turned ten...
+Dialogue: 0,0:03:54.10,0:03:57.38,Default - flashback,Bug,0,0,0,,Big... light... went... that way...
+Dialogue: 0,0:03:57.70,0:04:02.17,Default - italics,Otto,0,0,0,,Those meaningless voices started to \Ntransform into sounds with meaning.
+Dialogue: 0,0:04:02.96,0:04:04.64,Default - flashback,Bro,0,0,0,,You can understand what animals say?
+Dialogue: 0,0:04:04.99,0:04:05.74,Default - flashback,Otto,0,0,0,,Yeah.
+Dialogue: 0,0:04:08.13,0:04:10.81,Default - flashback,Bug,0,0,0,,Rain... fall soon. Rain soon.
+Dialogue: 0,0:04:11.12,0:04:13.01,Default - flashback,Otto,0,0,0,,They say it's going to rain soon.
+Dialogue: 0,0:04:13.01,0:04:13.66,Default - flashback,Bro,0,0,0,,Huh?
+Dialogue: 0,0:04:22.29,0:04:24.91,Default - flashback,Bro,0,0,0,,Otto, that's an amazing power.
+Dialogue: 0,0:04:25.23,0:04:26.57,Default - flashback,Bro,0,0,0,,And because it's so amazing,
+Dialogue: 0,0:04:26.57,0:04:30.32,Default - flashback,,0,0,0,,you shouldn't talk to zodda \Nbugs when people are around.
+Dialogue: 0,0:04:30.32,0:04:31.12,Default - flashback,Otto,0,0,0,,Why not?
+Dialogue: 0,0:04:31.58,0:04:34.10,Default - flashback,Bro,0,0,0,,Divine protections are blessings \Ngranted by this world,
+Dialogue: 0,0:04:34.10,0:04:36.58,Default - flashback,Bro,0,0,0,,but there are people who would \Ntry to take advantage of it.
+Dialogue: 0,0:04:36.90,0:04:38.92,Default - flashback,Bro,0,0,0,,You have to keep your power hidden.
+Dialogue: 0,0:04:40.41,0:04:44.59,Default - flashback,Otto,0,0,0,,That's why I can't talk to you around \Nother people anymore, Fulfew.
+Dialogue: 0,0:04:45.02,0:04:47.28,Default - flashback,Fulfew,0,0,0,,I understand, Young Master.
+Dialogue: 0,0:04:47.93,0:04:49.07,Default - flashback,Kid,0,0,0,,Liar!
+Dialogue: 0,0:04:49.07,0:04:50.79,Default - flashback,Kid,0,0,0,,Liar! Liar!
+Dialogue: 0,0:04:50.79,0:04:51.76,Default - flashback,Kid,0,0,0,,You're just a liar!
+Dialogue: 0,0:04:51.76,0:04:52.79,Default - flashback,Kid,0,0,0,,We know it's all lies!
+Dialogue: 0,0:04:52.79,0:04:53.62,Default - flashback,Kid,0,0,0,,You're so lying!
+Dialogue: 0,0:04:53.62,0:04:55.27,Default - flashback,Bro,0,0,0,,I'm not lying!
+Dialogue: 0,0:04:55.27,0:04:58.51,Default - flashback,Bro,0,0,0,,My big brother Otto can talk to animals!
+Dialogue: 0,0:04:59.55,0:05:01.44,Default - flashback,Bro,0,0,0,,Can't you, Otto?!
+Dialogue: 0,0:05:20.68,0:05:21.37,Default - flashback,Kid,0,0,0,,It's true!
+Dialogue: 0,0:05:21.37,0:05:22.17,Default - flashback,Kid,0,0,0,,Zodda bugs!
+Dialogue: 0,0:05:26.34,0:05:28.93,Default - flashback,Guy,0,0,0,,Oh, no! Zodda bugs!
+Dialogue: 0,0:05:33.75,0:05:35.23,Default - flashback,Kid,0,0,0,,You zodda bug freak!
+Dialogue: 0,0:05:38.16,0:05:41.27,Default - italics,Otto,0,0,0,,After that, I sealed my divine protection
+Dialogue: 0,0:05:41.27,0:05:43.71,Default - italics,Otto,0,0,0,,and swore never to use it again.
+Dialogue: 0,0:05:46.41,0:05:48.53,Default - italics,Otto,0,0,0,,Then when I was fifteen...
+Dialogue: 0,0:05:50.30,0:05:54.16,Default - flashback,Guy,0,0,0,,You son of a bitch! I know \Nyou were with my girlfriend!
+Dialogue: 0,0:05:54.16,0:05:56.51,Default - flashback,Otto,0,0,0,,W-Wait a—
+Dialogue: 0,0:05:55.45,0:05:57.92,Default - flashback,Guy,0,0,0,,{\an8}Shut the hell up, you zodda bug freak!
+Dialogue: 0,0:05:58.13,0:06:01.17,Default - flashback,Otto,0,0,0,,Zodda bug... freak?
+Dialogue: 0,0:06:02.90,0:06:05.26,Default - flashback,Otto,0,0,0,,I'm gonna find out the truth!
+Dialogue: 0,0:06:06.18,0:06:06.88,Default - flashback,Dog,0,0,0,,I saw.
+Dialogue: 0,0:06:33.46,0:06:34.83,Default - flashback,Otto,0,0,0,,I know the truth!
+Dialogue: 0,0:06:34.83,0:06:37.83,Default - flashback,Otto,0,0,0,,You're the eighth guy she's been with!
+Dialogue: 0,0:06:38.96,0:06:39.75,Default - flashback,Girl,0,0,0,,You jerk!
+Dialogue: 0,0:06:41.08,0:06:43.09,Default - flashback,Girl,0,0,0,,Someone kill him!
+Dialogue: 0,0:06:47.37,0:06:50.55,Default - italics,Otto,0,0,0,,I made an enemy of the daughter of \Nthe most powerful person in town,
+Dialogue: 0,0:06:50.55,0:06:52.67,Default - italics,Otto,0,0,0,,and they ran me out.
+Dialogue: 0,0:06:58.54,0:07:02.76,Default - italics,Otto,0,0,0,,After that, I unexpectedly found \Nmy independence as a merchant,
+Dialogue: 0,0:07:02.76,0:07:04.52,Default - italics,Otto,0,0,0,,and I busted my butt working.
+Dialogue: 0,0:07:08.66,0:07:13.41,Default - italics,Otto,0,0,0,,I made up my mind that I'd \Nrun my own shop one day.
+Dialogue: 0,0:07:18.40,0:07:19.99,Default - italics,Otto,0,0,0,,You can do it, Otto!
+Dialogue: 0,0:07:20.77,0:07:22.70,Default - italics,Otto,0,0,0,,Go, go, Otto!
+Dialogue: 0,0:07:29.69,0:07:31.77,Default - flashback,Petel,0,0,0,,Well, well, well...
+Dialogue: 0,0:07:31.77,0:07:34.47,Default - flashback,Petel,0,0,0,,Where are you off to in such a...
+Dialogue: 0,0:07:34.88,0:07:35.97,Default - flashback,Petel,0,0,0,,hurry?!
+Dialogue: 0,0:08:12.63,0:08:14.80,Default - flashback,Ricardo,0,0,0,,You're one lucky boy.
+Dialogue: 0,0:08:14.80,0:08:17.51,Default - flashback,Ricardo,0,0,0,,You woulda been killed if I hadn't found ya.
+Dialogue: 0,0:08:17.89,0:08:20.98,Default - flashback,Ricardo,0,0,0,,Better be grateful to the boss kid.
+Dialogue: 0,0:08:20.98,0:08:23.41,Default - flashback,Otto,0,0,0,,B-Boss... kid?
+Dialogue: 0,0:08:23.41,0:08:24.77,Default - flashback,Ricardo,0,0,0,,Yeah, he's our boss.
+Dialogue: 0,0:08:24.98,0:08:28.14,Default - flashback,Ricardo,0,0,0,,And he's the guy who saved your life.
+Dialogue: 0,0:08:28.14,0:08:31.52,Default - flashback,Otto,0,0,0,,I-I understand. Thank you very much.
+Dialogue: 0,0:08:31.99,0:08:33.53,Default - flashback,Otto,0,0,0,,And I should thank him, too.
+Dialogue: 0,0:08:34.82,0:08:37.12,Default - flashback,Ricardo,0,0,0,,If yer gonna cry, go hide first.
+Dialogue: 0,0:08:38.17,0:08:41.21,Default - flashback,Ricardo,0,0,0,,No man should start sobbin' \Nin front of anyone.
+Dialogue: 0,0:08:41.21,0:08:43.52,Default - flashback,Otto,0,0,0,,Huh? C-Cry?
+Dialogue: 0,0:08:49.01,0:08:49.88,Default - flashback,Otto,0,0,0,,Darn it...
+Dialogue: 0,0:08:51.62,0:08:52.69,Default - flashback,Otto,0,0,0,,What is this?
+Dialogue: 0,0:08:53.92,0:08:56.57,Default - flashback,Otto,0,0,0,,This... Th-This...
+Dialogue: 0,0:08:59.85,0:09:04.50,Default - flashback,Otto,0,0,0,,I... I'm so glad I didn't die...
+Dialogue: 0,0:09:05.20,0:09:09.92,Default - italics,Otto,0,0,0,,I realized that every time I cry, \Nit marks a rebirth in my life.
+Dialogue: 0,0:09:10.47,0:09:13.44,Default - italics,Otto,0,0,0,,My first cry as a baby \Nafter receiving life...
+Dialogue: 0,0:09:14.32,0:09:15.65,Default - italics,Otto,0,0,0,,My second cry after learning
+Dialogue: 0,0:09:16.12,0:09:19.58,Default - italics,Otto,0,0,0,,of my family's love and realizing \Nwhere my heart lay...
+Dialogue: 0,0:09:20.03,0:09:23.24,Default - italics,Otto,0,0,0,,And this day, the third, \Nwhen I had a brush with death,
+Dialogue: 0,0:09:23.24,0:09:27.24,Default - italics,Otto,0,0,0,,and gained an understanding of my \Npurpose and reason for living.
+Dialogue: 0,0:09:29.17,0:09:33.67,Default,Otto,0,0,0,,I wasn't actually asked \Nto buy time this way...
+Dialogue: 0,0:09:33.67,0:09:36.19,Default,Otto,0,0,0,,But it's all to help my friend!
+Dialogue: 0,0:09:42.72,0:09:44.60,Default,Bird,0,0,0,,...coming! Coming!
+Dialogue: 0,0:09:44.60,0:09:45.92,Default,Bird,0,0,0,,Bad one coming!
+Dialogue: 0,0:09:45.92,0:09:47.06,Default,Otto,0,0,0,,I know that!
+Dialogue: 0,0:09:47.34,0:09:49.52,Default,Bug,0,0,0,,Right behind you. Already here.
+Dialogue: 0,0:09:49.52,0:09:51.45,Default,Otto,0,0,0,,I said I {\i1}know{\i0} that!
+Dialogue: 0,0:09:51.45,0:09:53.98,Default,Otto,0,0,0,,I planned for it! It's all \Npart of the calculation!
+Dialogue: 0,0:09:53.98,0:09:56.24,Default,Hamster,0,0,0,,You're going to die. Poor thing.
+Dialogue: 0,0:09:56.45,0:10:00.22,Default,Otto,0,0,0,,Could you please stop being so pessimistic?!
+Dialogue: 0,0:10:08.02,0:10:11.15,Default,Otto,0,0,0,,Is this what happens when I keep using it?
+Dialogue: 0,0:10:11.15,0:10:14.42,Default,Otto,0,0,0,,My divine protection is such a hassle.
+Dialogue: 0,0:10:15.25,0:10:20.14,Default,Otto,0,0,0,,I wonder if Natsuki-san... is getting \Nhis chance to talk to Emilia-sama.
+Dialogue: 0,0:10:44.14,0:10:46.04,Default,Garfiel,0,0,0,,Found ya!
+Dialogue: 0,0:10:57.39,0:10:58.70,Default,Garfiel,0,0,0,,Damn you!
+Dialogue: 0,0:10:59.51,0:11:02.68,Default,Otto,0,0,0,,I was given a really exciting \Nrole to play for once!
+Dialogue: 0,0:11:02.68,0:11:05.18,Default,Otto,0,0,0,,I'm not letting you catch me that easily!
+Dialogue: 0,0:11:33.22,0:11:35.54,Default,Otto,0,0,0,,Come on, give me a break...
+Dialogue: 0,0:11:35.54,0:11:37.21,Default,Garfiel,0,0,0,,I don't think so!
+Dialogue: 0,0:11:42.39,0:11:45.39,Default,Garfiel,0,0,0,,I'm not lettin' you pull \Nany of your shit again!
+Dialogue: 0,0:11:45.77,0:11:48.21,Default,Otto,0,0,0,,I... I wouldn't be so sure...
+Dialogue: 0,0:11:48.57,0:11:50.57,Default,Otto,0,0,0,,This fight isn't over ye—
+Dialogue: 0,0:11:51.33,0:11:54.02,Default,Garfiel,0,0,0,,I told you, I'm not lettin' \Nyou pull any shit!
+Dialogue: 0,0:11:54.53,0:11:56.72,Default,Garfiel,0,0,0,,Frankly, you surprised me.
+Dialogue: 0,0:11:56.72,0:11:59.98,Default,Garfiel,0,0,0,,I seriously never woulda \Nthought you had it in ya.
+Dialogue: 0,0:12:01.51,0:12:05.79,Default,Garfiel,0,0,0,,You'll hafta forgive me for doin' \Nsomethin' so shitty to a man.
+Dialogue: 0,0:12:08.41,0:12:11.46,Default,Otto,0,0,0,,I think I've done all I could.
+Dialogue: 0,0:12:11.66,0:12:13.85,Default,Garfiel,0,0,0,,Gimme the stone back right now!
+Dialogue: 0,0:12:13.85,0:12:15.29,Default,Garfiel,0,0,0,,Enough already, damn it!
+Dialogue: 0,0:12:19.88,0:12:22.92,Default,Garfiel,0,0,0,,A'right, then. When you \Nwake up, this'll all be—
+Dialogue: 0,0:12:22.92,0:12:26.68,Default,Otto,0,0,0,,Let's just say my personal battle ends here.
+Dialogue: 0,0:12:28.58,0:12:29.18,Default,Garfiel,0,0,0,,Ram!
+Dialogue: 0,0:12:29.18,0:12:30.06,Default,Ram,0,0,0,,El Fula!
+Dialogue: 0,0:12:30.84,0:12:32.40,Default,Garfiel,0,0,0,,Cocky bitch!
+Dialogue: 0,0:12:36.57,0:12:40.09,Default,Ram,0,0,0,,Not that I didn't know it, but you're \Nso pathetic, I couldn't watch.
+Dialogue: 0,0:12:40.09,0:12:44.36,Default,Otto,0,0,0,,Isn't that a little harsh toward someone \Nwho just gave all he had fighting?
+Dialogue: 0,0:12:44.57,0:12:47.12,Default,Ram,0,0,0,,All you had? In the state you're in?
+Dialogue: 0,0:12:47.60,0:12:51.14,Default,Otto,0,0,0,,I've never seen a maid as well-described \Nas the polar opposite of soothing!
+Dialogue: 0,0:12:51.14,0:12:53.41,Default,Garfiel,0,0,0,,Hey, Ram, doesn't joining their side mean
+Dialogue: 0,0:12:53.41,0:12:57.13,Default,Garfiel,0,0,0,,you're goin' against what \Nthat bastard Roswaal wants?
+Dialogue: 0,0:12:57.53,0:13:00.40,Default,Ram,0,0,0,,I would give my very soul to fulfill \Nmy master's fondest desire.
+Dialogue: 0,0:13:00.96,0:13:01.59,Default,Ram,0,0,0,,But...
+Dialogue: 0,0:13:02.02,0:13:03.80,Default,Ram,0,0,0,,in my own way.
+Dialogue: 0,0:13:04.04,0:13:05.83,Default,Garfiel,0,0,0,,Cut the shit!
+Dialogue: 0,0:13:05.83,0:13:09.85,Default,Garfiel,0,0,0,,What do you think is happenin' \Nwhile you keep me here?!
+Dialogue: 0,0:13:09.85,0:13:13.22,Default,Garfiel,0,0,0,,You really think he's worth \Ntrustin' that much?!
+Dialogue: 0,0:13:13.22,0:13:15.17,Default,Otto,0,0,0,,Is Natsuki-san worth it?
+Dialogue: 0,0:13:15.55,0:13:18.48,Default,Otto,0,0,0,,Well, if we're talking about \Nwhether he's worth anything,
+Dialogue: 0,0:13:18.48,0:13:19.96,Default,Otto,0,0,0,,I suppose he's not.
+Dialogue: 0,0:13:19.96,0:13:20.80,Default,Garfiel,0,0,0,,Huh?!
+Dialogue: 0,0:13:20.80,0:13:23.84,Default,Otto,0,0,0,,But I look forward to seeing \Nwhat flowers bloom from him,
+Dialogue: 0,0:13:23.84,0:13:26.08,Default,Otto,0,0,0,,so I keep pruning and \Nbrushing off the bugs...
+Dialogue: 0,0:13:27.76,0:13:29.91,Default,Otto,0,0,0,,I suppose that's the mood I'm in now.
+Dialogue: 0,0:13:30.16,0:13:35.90,Default,Ram,0,0,0,,Hmph. Frankly, I have no idea what \Ngives you such high hopes for Barusu.
+Dialogue: 0,0:13:36.82,0:13:41.38,Default,Ram,0,0,0,,He's weak, useless, and so incompetent, \Nhe can't even make tea right.
+Dialogue: 0,0:13:41.38,0:13:45.13,Default,Otto,0,0,0,,That's going a bit too far... \Nor maybe not, actually.
+Dialogue: 0,0:13:45.44,0:13:48.69,Default,Ram,0,0,0,,But... when it's do or die,
+Dialogue: 0,0:13:48.69,0:13:50.47,Default,Ram,0,0,0,,he has bizarrely good timing.
+Dialogue: 0,0:13:52.43,0:13:54.04,Default,Ram,0,0,0,,A man who only has good timing.
+Dialogue: 0,0:13:54.04,0:13:55.23,Default,,0,0,0,,That's what Barusu is.
+Dialogue: 0,0:13:56.08,0:13:59.89,Default,Ram,0,0,0,,If he believes he sees an \Nopportunity and acts on it,
+Dialogue: 0,0:14:00.54,0:14:02.82,Default,Ram,0,0,0,,you know that's the only path to victory.
+Dialogue: 0,0:14:03.07,0:14:06.76,Default,Otto,0,0,0,,I guess when all's said and done, \Nyou trust Natsuki-san too, Ram-san.
+Dialogue: 0,0:14:06.76,0:14:07.79,Default,Ram,0,0,0,,That's "Ram-sama."
+Dialogue: 0,0:14:07.79,0:14:09.95,Default,Otto,0,0,0,,That's such a hostile way \Nto hide your shyness!
+Dialogue: 0,0:14:11.62,0:14:13.49,Default,Garfiel,0,0,0,,Enough!
+Dialogue: 0,0:14:25.50,0:14:26.54,Default,Ram,0,0,0,,Stay back.
+Dialogue: 0,0:14:26.96,0:14:27.97,Default,Otto,0,0,0,,Wait... Ram-san!
+Dialogue: 0,0:14:38.00,0:14:41.39,Default,Ram,0,0,0,,Have you ever once beaten me in a punch-out?
+Dialogue: 0,0:14:47.33,0:14:48.90,Default,Otto,0,0,0,,No... way...
+Dialogue: 0,0:15:01.84,0:15:04.13,Default,Ram,0,0,0,,You've gotten stronger, Garf.
+Dialogue: 0,0:15:24.08,0:15:25.90,Default,Ram,0,0,0,,Al Fula!
+Dialogue: 0,0:15:32.13,0:15:35.95,Default,Subaru,0,0,0,,I'm counting on you, Otto. \NPlease don't do anything crazy.
+Dialogue: 0,0:15:37.84,0:15:38.70,Default,Subaru,0,0,0,,Now...
+Dialogue: 0,0:15:39.86,0:15:41.96,Default,Subaru,0,0,0,,I'm going to do my part.
+Dialogue: 0,0:15:46.61,0:15:49.32,Default,Subaru,0,0,0,,Oh, good. I finally found you.
+Dialogue: 0,0:15:53.93,0:15:56.93,Episode Title,Title,0,0,0,,{\pos(320,60)\t(1,3000,\fs40)\c&H9B9F92&}O{\c&HFFFFFF&}tto Suwen
+Dialogue: 0,0:16:00.72,0:16:03.94,Default,Subaru,0,0,0,,You really thought this through, \Ndidn't you, Emilia-tan?
+Dialogue: 0,0:16:04.19,0:16:07.34,Default,Subaru,0,0,0,,You knew no one would find \Nyou if you holed up in here.
+Dialogue: 0,0:16:08.27,0:16:13.01,Default,Emilia,0,0,0,,Why... are you here, Subaru? You don't...
+Dialogue: 0,0:16:13.01,0:16:16.06,Default,Subaru,0,0,0,,...get forced back as hard as Roswaal?
+Dialogue: 0,0:16:16.72,0:16:21.45,Default,Subaru,0,0,0,,I mean, I'm here, but I'm\Nfighting pretty hard to endure.
+Dialogue: 0,0:16:21.83,0:16:23.76,Default,Emilia,0,0,0,,I... see...
+Dialogue: 0,0:16:23.76,0:16:28.78,Default,Subaru,0,0,0,,Half of me believed you'd be here, \Nand half of me just wished for it.
+Dialogue: 0,0:16:29.84,0:16:31.65,Default,Emilia,0,0,0,,Half... and half...
+Dialogue: 0,0:16:31.65,0:16:33.66,Default,Subaru,0,0,0,,I'm so relieved that I found you.
+Dialogue: 0,0:16:34.54,0:16:36.40,Default,Emilia,0,0,0,,Just... relieved?
+Dialogue: 0,0:16:37.27,0:16:39.33,Default,Emilia,0,0,0,,You're not angry?
+Dialogue: 0,0:16:39.33,0:16:41.41,Default,Subaru,0,0,0,,What's this about, Emilia-tan?
+Dialogue: 0,0:16:41.41,0:16:44.47,Default,Subaru,0,0,0,,Were you actually afraid I'd be mad at you?
+Dialogue: 0,0:16:44.47,0:16:46.22,Default,Subaru,0,0,0,,I'm not angry.
+Dialogue: 0,0:16:46.22,0:16:49.40,Default,Subaru,0,0,0,,Though I did panic, and frankly, \NI wasn't even sure I was alive.
+Dialogue: 0,0:16:49.94,0:16:52.64,Default,Emilia,0,0,0,,I see. You're not angry.
+Dialogue: 0,0:16:52.99,0:16:53.87,Default,Subaru,0,0,0,,Emilia?
+Dialogue: 0,0:16:56.05,0:16:59.55,Default,Emilia,0,0,0,,You're not angry at me, Subaru.
+Dialogue: 0,0:17:01.12,0:17:03.02,Default,Emilia,0,0,0,,You won't even get angry.
+Dialogue: 0,0:17:04.42,0:17:07.66,Default,Emilia,0,0,0,,Why won't you get angry?
+Dialogue: 0,0:17:08.24,0:17:11.28,Default,Emilia,0,0,0,,What I did was selfish, wasn't it?
+Dialogue: 0,0:17:11.28,0:17:13.01,Default,Emilia,0,0,0,,It caused trouble for you, didn't it?
+Dialogue: 0,0:17:13.37,0:17:16.40,Default,Emilia,0,0,0,,I worried you by leaving \Nwithout saying anything.
+Dialogue: 0,0:17:17.22,0:17:21.09,Default,Emilia,0,0,0,,Are you not angry because you d-didn't \Nexpect anything in the first place?
+Dialogue: 0,0:17:21.09,0:17:24.88,Default,Emilia,0,0,0,,You're kind to me even when I mess up
+Dialogue: 0,0:17:24.88,0:17:27.06,Default,Emilia,0,0,0,,because you're not even \Ndisappointed in me, right?
+Dialogue: 0,0:17:27.06,0:17:30.69,Default,Emilia,0,0,0,,Because you know it's \Nnever going to go right?
+Dialogue: 0,0:17:30.93,0:17:33.87,Default,Subaru,0,0,0,,No, Emilia! That's not what I think!
+Dialogue: 0,0:17:33.87,0:17:35.07,Default,Emilia,0,0,0,,Then...
+Dialogue: 0,0:17:35.90,0:17:37.45,Default,Emilia,0,0,0,,Then why?
+Dialogue: 0,0:17:38.42,0:17:41.30,Default,Emilia,0,0,0,,Why didn't you keep your promise?!
+Dialogue: 0,0:17:41.76,0:17:45.66,Default,Emilia,0,0,0,,You and Puck both broke \Nyour word and went away.
+Dialogue: 0,0:17:46.14,0:17:49.22,Default,Emilia,0,0,0,,You went away and left me behind.
+Dialogue: 0,0:17:50.32,0:17:51.95,Default,Emilia,0,0,0,,You're a liar.
+Dialogue: 0,0:17:52.52,0:17:54.08,Default,,0,0,0,,Puck is a liar.
+Dialogue: 0,0:17:55.67,0:17:56.70,Default,Emilia,0,0,0,,Liar...
+Dialogue: 0,0:17:57.78,0:17:59.09,Default,,0,0,0,,You liar...
+Dialogue: 0,0:17:59.09,0:17:59.90,Default,Subaru,0,0,0,,Emilia...
+Dialogue: 0,0:17:59.90,0:18:02.76,Default,Emilia,0,0,0,,You shouldn't... break a promise...
+Dialogue: 0,0:18:03.22,0:18:04.72,Default,Emilia,0,0,0,,You shouldn't lie!
+Dialogue: 0,0:18:05.01,0:18:06.72,Default,Emilia,0,0,0,,It's wrong!
+Dialogue: 0,0:18:20.72,0:18:21.71,Default,Subaru,0,0,0,,Emilia...
+Dialogue: 0,0:18:22.57,0:18:24.62,Default,Subaru,0,0,0,,I love you.
+Dialogue: 0,0:18:24.99,0:18:25.58,Default,Emilia,0,0,0,,Huh?
+Dialogue: 0,0:18:28.12,0:18:32.46,Default,Subaru,0,0,0,,Night after night, you go rushing into \Nthe same damn trial over and over.
+Dialogue: 0,0:18:32.46,0:18:35.63,Default,Subaru,0,0,0,,What the hell is that trial, anyway?\N It's just the past!
+Dialogue: 0,0:18:35.63,0:18:38.53,Default,Subaru,0,0,0,,Don't keep moping over stuff \Nthat's over and done with!
+Dialogue: 0,0:18:38.53,0:18:39.68,Default,Emilia,0,0,0,,Uh, wha...
+Dialogue: 0,0:18:39.68,0:18:44.40,Default,Subaru,0,0,0,,When I tried to do it for you, you \Ninsisted that only you could do it.
+Dialogue: 0,0:18:44.40,0:18:47.07,Default,Subaru,0,0,0,,So when you blow it, that just \Nmeans you were all talk!
+Dialogue: 0,0:18:47.07,0:18:48.57,Default,Emilia,0,0,0,,S-Subaru...
+Dialogue: 0,0:18:48.57,0:18:51.61,Default,Subaru,0,0,0,,And in the end, when your \Npet and guardian takes off,
+Dialogue: 0,0:18:51.61,0:18:54.57,Default,Subaru,0,0,0,,you abandon your duties and run off \Nto sulk and cry your eyes out?
+Dialogue: 0,0:18:54.57,0:18:56.53,Default,Subaru,0,0,0,,I can't put up with it any longer!
+Dialogue: 0,0:19:00.42,0:19:02.21,Default,Emilia,0,0,0,,You're right.
+Dialogue: 0,0:19:02.21,0:19:06.49,Default,,0,0,0,,It only makes sense that \Nyou'd think of me that way.
+Dialogue: 0,0:19:06.70,0:19:07.45,Default,Subaru,0,0,0,,But still...
+Dialogue: 0,0:19:08.54,0:19:11.92,Default,Subaru,0,0,0,,I love you, Emilia.
+Dialogue: 0,0:19:14.82,0:19:16.66,Default,Subaru,0,0,0,,I love you.
+Dialogue: 0,0:19:17.38,0:19:21.59,Default,Subaru,0,0,0,,I love you so, so, so much, I don't \Nknow what to do with myself.
+Dialogue: 0,0:19:21.90,0:19:24.34,Default,Emilia,0,0,0,,Wh-Where did all this come from?
+Dialogue: 0,0:19:24.34,0:19:27.36,Default,Subaru,0,0,0,,I love that beautiful silver hair of yours,
+Dialogue: 0,0:19:27.36,0:19:30.64,Default,Subaru,0,0,0,,I love those damp purple \Njewels you have for eyes.
+Dialogue: 0,0:19:31.04,0:19:34.23,Default,Subaru,0,0,0,,I love your voice and how just \Nhearing it puts me in a trance.
+Dialogue: 0,0:19:34.43,0:19:37.87,Default,Subaru,0,0,0,,Your long, slender arms \Nand legs, your pale skin,
+Dialogue: 0,0:19:38.24,0:19:41.82,Default,Subaru,0,0,0,,and your height are all so perfect \Nto me that I can't stand it.
+Dialogue: 0,0:19:41.82,0:19:44.45,Default,Subaru,0,0,0,,Just being with you makes my \Nheart race out of control.
+Dialogue: 0,0:19:44.45,0:19:45.37,Default,Subaru,0,0,0,,It's scary, honestly.
+Dialogue: 0,0:19:47.33,0:19:49.70,Default,Subaru,0,0,0,,I love how you're a little \Nabsent-minded, too.
+Dialogue: 0,0:19:49.70,0:19:52.30,Default,Subaru,0,0,0,,The way you give everything \Nyour all is adorable,
+Dialogue: 0,0:19:52.69,0:19:55.87,Default,Subaru,0,0,0,,and I respect the way you do \Nyour best to help others.
+Dialogue: 0,0:19:56.26,0:19:59.96,Default,Subaru,0,0,0,,It's hard to leave you alone when I see \Nyou putting others before yourself.
+Dialogue: 0,0:20:00.50,0:20:04.53,Default,Subaru,0,0,0,,I want to see all the expressions you \Nmake from right here beside you.
+Dialogue: 0,0:20:05.80,0:20:07.74,Default,Emilia,0,0,0,,Th-This is no time for...
+Dialogue: 0,0:20:08.47,0:20:10.45,Default,Emilia,0,0,0,,Stop playing around!
+Dialogue: 0,0:20:10.45,0:20:13.04,Default,Emilia,0,0,0,,Why are you suddenly saying all this?!
+Dialogue: 0,0:20:13.04,0:20:15.30,Default,Emilia,0,0,0,,That's not what we were talking about!
+Dialogue: 0,0:20:15.30,0:20:17.81,Default,Emilia,0,0,0,,You were saying that I'm utterly useless,
+Dialogue: 0,0:20:17.81,0:20:19.11,Default,,0,0,0,,that you couldn't put up with me!
+Dialogue: 0,0:20:19.11,0:20:20.40,Default,Subaru,0,0,0,,Yeah, you're right.
+Dialogue: 0,0:20:20.40,0:20:23.46,Default,Emilia,0,0,0,,So why would you forgive \Nme for being so useless?!
+Dialogue: 0,0:20:23.46,0:20:26.45,Default,Subaru,0,0,0,,If that answer is all you want, \NI've said it over and over!
+Dialogue: 0,0:20:26.78,0:20:29.45,Default,Subaru,0,0,0,,It's because I love you!
+Dialogue: 0,0:20:31.25,0:20:33.39,Default,Subaru,0,0,0,,I'm head-over-heels in love with you!
+Dialogue: 0,0:20:33.39,0:20:36.24,Default,Subaru,0,0,0,,Everything about you shines in my eyes!
+Dialogue: 0,0:20:36.71,0:20:39.06,Default,Subaru,0,0,0,,Yeah, of course, parts of you aren't perfect.
+Dialogue: 0,0:20:39.06,0:20:42.21,Default,Subaru,0,0,0,,You're not an angel or a goddess. \NYou're an ordinary girl.
+Dialogue: 0,0:20:42.21,0:20:44.77,Default,Subaru,0,0,0,,You'll feel so bad that you \Nwant to cry sometimes,
+Dialogue: 0,0:20:44.77,0:20:48.22,Default,Subaru,0,0,0,,and you'll want to run away from \Nthings that hurt! I get that!
+Dialogue: 0,0:20:48.51,0:20:53.63,Default,Subaru,0,0,0,,But even including that weakness and \Nthe parts you might even call ugly...
+Dialogue: 0,0:20:54.29,0:20:57.11,Default,Subaru,0,0,0,,I love every part of your being, Emilia.
+Dialogue: 0,0:20:58.46,0:21:01.76,Default,Emilia,0,0,0,,That's just... t-too selfish!
+Dialogue: 0,0:21:01.76,0:21:04.12,Default,Emilia,0,0,0,,You just named all the things \Nthat make me useless,
+Dialogue: 0,0:21:04.69,0:21:06.70,Default,Emilia,0,0,0,,and you still say you love me?
+Dialogue: 0,0:21:07.43,0:21:08.99,Default,Emilia,0,0,0,,How can you expect me to believe you?!
+Dialogue: 0,0:21:08.99,0:21:12.13,Default,Subaru,0,0,0,,You're wrong! You've got \Nit completely wrong!
+Dialogue: 0,0:21:12.13,0:21:16.51,Default,Subaru,0,0,0,,It's not because I believe \Nin you that I love you!
+Dialogue: 0,0:21:16.51,0:21:19.70,Default,Subaru,0,0,0,,I believe in you because I love you!
+Dialogue: 0,0:21:19.70,0:21:23.18,Default,Emilia,0,0,0,,Just loving someone isn't a \Nreason to believe in them!
+Dialogue: 0,0:21:24.44,0:21:27.57,Default,Subaru,0,0,0,,If just loving you isn't a \Nreason to believe in you...
+Dialogue: 0,0:21:27.57,0:21:31.32,Default,Subaru,0,0,0,,Then who the hell would willingly \Ngo through all this suffering
+Dialogue: 0,0:21:31.32,0:21:34.98,Default,Subaru,0,0,0,,to come and help a pain \Nin the ass like you?!
+Dialogue: 0,0:21:34.98,0:21:38.29,Default,Subaru,0,0,0,,I love you so much it makes me crazy!
+Dialogue: 0,0:21:38.29,0:21:40.36,Default,Subaru,0,0,0,,I love you so much I could die!
+Dialogue: 0,0:21:40.59,0:21:43.32,Default,Subaru,0,0,0,,That's why I put up with \Nthe pain and suffering!
+Dialogue: 0,0:21:43.32,0:21:46.62,Default,Subaru,0,0,0,,Even now, I feel like I might puke, \Nbut I'm still standing in front of you!
+Dialogue: 0,0:21:47.52,0:21:50.63,Default,Emilia,0,0,0,,I never asked you to do that!
+Dialogue: 0,0:21:50.63,0:21:52.32,Default,Emilia,0,0,0,,You're just being selfish!
+Dialogue: 0,0:21:52.32,0:21:56.37,Default,,0,0,0,,You're not thinking about my feelings at all!
+Dialogue: 0,0:21:56.37,0:21:59.25,Default,Emilia,0,0,0,,You have no idea how \NI feel every time I see you
+Dialogue: 0,0:21:59.72,0:22:02.59,Default,Emilia,0,0,0,,getting hurt because of me!
+Dialogue: 0,0:22:02.59,0:22:05.73,Default,Subaru,0,0,0,,How {\i1}would{\i0} I know?! I don't \Neven think about it!
+Dialogue: 0,0:22:05.73,0:22:09.68,Default,Subaru,0,0,0,,All I think about is how to \Nlook good in front of you!
+Dialogue: 0,0:22:09.68,0:22:11.81,Default,Subaru,0,0,0,,I'm suffering for you here!
+Dialogue: 0,0:22:11.81,0:22:14.08,Default,,0,0,0,,At least try to look as \Ncute as I hoped you would!
+Dialogue: 0,0:22:14.08,0:22:16.14,Default,Emilia,0,0,0,,Don't talk like I'm just some doll!
+Dialogue: 0,0:22:16.14,0:22:18.77,Default,Emilia,0,0,0,,Why did you break your promise?!
+Dialogue: 0,0:22:18.77,0:22:21.52,Default,Emilia,0,0,0,,If you'd just done what I asked you to,\N that would've been enough!
+Dialogue: 0,0:22:21.52,0:22:23.48,Default,Emilia,0,0,0,,Why wouldn't you even do that?!
+Dialogue: 0,0:22:23.48,0:22:25.81,Default,Emilia,0,0,0,,You actually hate me, don't you?!
+Dialogue: 0,0:22:25.81,0:22:26.46,Default,Subaru,0,0,0,,I love you!
+Dialogue: 0,0:22:26.46,0:22:27.07,Default,Emilia,0,0,0,,Liar!
+Dialogue: 0,0:22:27.07,0:22:28.91,Default,Subaru,0,0,0,,I'm not lying! I love you!
+Dialogue: 0,0:22:28.91,0:22:30.03,Default,Emilia,0,0,0,,Then...
+Dialogue: 0,0:22:33.42,0:22:34.48,Default,Emilia,0,0,0,,Why?
+Dialogue: 0,0:22:35.23,0:22:37.63,Default,,0,0,0,,Why did you break your promise?
+Dialogue: 0,0:22:39.34,0:22:40.47,Default,Subaru,0,0,0,,I can't tell you.
+Dialogue: 0,0:22:40.87,0:22:44.17,Default,Emilia,0,0,0,,If you'd stayed with me until \Nmorning like you promised,
+Dialogue: 0,0:22:44.65,0:22:47.72,Default,Emilia,0,0,0,,I think I could have believed you.
+Dialogue: 0,0:22:47.72,0:22:51.18,Default,Emilia,0,0,0,,I could have believed you and \Nentrusted you with everything.
+Dialogue: 0,0:22:52.37,0:22:54.80,Default,Emilia,0,0,0,,But you...
+Dialogue: 0,0:23:01.38,0:23:07.30,Default,Emilia,0,0,0,,Since Puck left, my memories \Nhave been slowly coming back.
+Dialogue: 0,0:23:07.78,0:23:10.50,Default,Emilia,0,0,0,,Sights in my mind that I don't recognize...
+Dialogue: 0,0:23:10.50,0:23:12.28,Default,Emilia,0,0,0,,Conversations I don't remember...
+Dialogue: 0,0:23:12.94,0:23:14.66,Default,Emilia,0,0,0,,More and more of them keep coming back.
+Dialogue: 0,0:23:15.22,0:23:18.79,Default,Emilia,0,0,0,,I thought I remembered \Neverything all this time,
+Dialogue: 0,0:23:19.73,0:23:23.41,Default,Emilia,0,0,0,,but I went and forgot them, \Nas if they never existed.
+Dialogue: 0,0:23:25.86,0:23:27.80,Default,Emilia,0,0,0,,When all the memories come back,
+Dialogue: 0,0:23:28.40,0:23:30.47,Default,Emilia,0,0,0,,what's going to happen to me?
+Dialogue: 0,0:23:31.19,0:23:33.71,Default,Emilia,0,0,0,,Is this me... really me?
+Dialogue: 0,0:23:34.18,0:23:36.31,Default,Emilia,0,0,0,,I forgot so many important things.
+Dialogue: 0,0:23:36.56,0:23:38.89,Default,Emilia,0,0,0,,I even forgot about Mother.
+Dialogue: 0,0:23:39.76,0:23:43.71,Default,Emilia,0,0,0,,And yet... I'm not wrong?
+Dialogue: 0,0:23:47.76,0:23:51.15,Default - flashback,Nahoko,0,0,0,,{\i1}What matters isn't how you start \Nor what happens in the middle.{\i0}
+Dialogue: 0,0:23:51.75,0:23:53.36,Default - flashback,Nahoko,0,0,0,,{\i1}It's how it ends.{\i0}
+Dialogue: 0,0:23:55.10,0:23:58.16,Default - italics,Subaru,0,0,0,,Yeah... you're right, Mom.
+Dialogue: 0,0:24:00.79,0:24:03.69,Default,Subaru,0,0,0,,No matter what memories you get back,
+Dialogue: 0,0:24:03.69,0:24:05.24,Default,Subaru,0,0,0,,it won't change anything.
+Dialogue: 0,0:24:06.55,0:24:08.25,Default,Subaru,0,0,0,,I love you.
+Dialogue: 0,0:24:08.69,0:24:10.26,Default,,0,0,0,,I'm always going to love you.
+Dialogue: 0,0:24:11.87,0:24:13.85,Default,Emilia,0,0,0,,I can't believe that.
+Dialogue: 0,0:24:14.35,0:24:22.01,Default,Emilia,0,0,0,,If the me that you say you love... \Ng-goes away, could you still...
+Dialogue: 0,0:24:22.01,0:24:23.17,Default,Subaru,0,0,0,,I could.
+Dialogue: 0,0:24:23.17,0:24:26.85,Default,Subaru,0,0,0,,No matter what happens, \Nyou're not going to go away.
+Dialogue: 0,0:24:27.34,0:24:28.98,Default,Subaru,0,0,0,,I love you.
+Dialogue: 0,0:24:29.31,0:24:30.86,Default,Emilia,0,0,0,,But you're a liar!
+Dialogue: 0,0:24:31.68,0:24:34.41,Default,Emilia,0,0,0,,You wouldn't make me believe you.
+Dialogue: 0,0:24:35.19,0:24:37.28,Default,Subaru,0,0,0,,Then I'll make you believe me now.
+Dialogue: 0,0:24:40.29,0:24:41.19,Default,Emilia,0,0,0,,Suba—
+Dialogue: 0,0:24:41.59,0:24:43.00,Default,Subaru,0,0,0,,If you don't want this, then dodge.
+Dialogue: 0,0:25:14.90,0:25:16.16,Default,Subaru,0,0,0,,I love you.
+Dialogue: 0,0:25:16.72,0:25:18.69,Default,Subaru,0,0,0,,No matter how many hopeless \Nsides of you I see,
+Dialogue: 0,0:25:18.69,0:25:20.69,Default,Subaru,0,0,0,,and even if we argue like this...
+Dialogue: 0,0:25:20.69,0:25:23.84,Default,Subaru,0,0,0,,I'm never going to stop loving you.
+Dialogue: 0,0:25:24.37,0:25:26.56,Default,Subaru,0,0,0,,That won't change, no matter what happens.
+Dialogue: 0,0:25:27.21,0:25:29.13,Default,Subaru,0,0,0,,I'll just love you even more than before.
+Dialogue: 0,0:25:29.55,0:25:32.80,Default,Subaru,0,0,0,,That's why I'll always believe in you.
+Dialogue: 0,0:25:33.57,0:25:35.09,Default,Subaru,0,0,0,,And if you want to know why...
+Dialogue: 0,0:25:36.82,0:25:38.65,Default,Emilia,0,0,0,,Because... you love me?
+Dialogue: 0,0:25:42.75,0:25:45.25,Default,Subaru,0,0,0,,With all those unfamiliar \Nmemories flooding you,
+Dialogue: 0,0:25:45.25,0:25:47.69,Default,Subaru,0,0,0,,it's only natural that you'd \Nfeel anxious and scared.
+Dialogue: 0,0:25:48.34,0:25:50.90,Default,Subaru,0,0,0,,But the path you've walked \Nuntil now won't go away.
+Dialogue: 0,0:25:52.08,0:25:54.03,Default,Subaru,0,0,0,,You're going to be fine.
+Dialogue: 0,0:25:54.34,0:25:58.08,Default,Emilia,0,0,0,,How can you say that for sure?
+Dialogue: 0,0:25:58.73,0:26:00.83,Default,Subaru,0,0,0,,What matters isn't how you start.
+Dialogue: 0,0:26:00.83,0:26:02.16,Default,,0,0,0,,It's how it ends.
+Dialogue: 0,0:26:03.91,0:26:07.37,Default,Subaru,0,0,0,,The woman I respect the most \Nin the whole world said so.
+Dialogue: 0,0:26:08.05,0:26:09.95,Default,Subaru,0,0,0,,You'll be fine, Emilia.
+Dialogue: 0,0:26:10.74,0:26:12.77,Default,Subaru,0,0,0,,I'm on your side.
+Dialogue: 0,0:26:12.77,0:26:14.53,Default,,0,0,0,,It's okay if you remember everything.
+Dialogue: 0,0:26:15.34,0:26:18.30,Default,Subaru,0,0,0,,And if you're still scared, we'll find it.
+Dialogue: 0,0:26:18.57,0:26:20.86,Default,Emilia,0,0,0,,Find... what?
+Dialogue: 0,0:26:22.32,0:26:26.19,Default,Subaru,0,0,0,,Just like my feelings for you make \Nme able to keep running forward,
+Dialogue: 0,0:26:26.66,0:26:30.84,Default,Subaru,0,0,0,,you'll find your most precious feeling, \Nthe one that makes you able to blow away
+Dialogue: 0,0:26:30.84,0:26:32.52,Default,Subaru,0,0,0,,all the anxieties and run forward.
+Dialogue: 0,0:26:34.73,0:26:39.90,Default,Subaru,0,0,0,,Of course, I'd like to hope that \Nprecious feeling will be for me.
+Dialogue: 0,0:26:41.18,0:26:44.10,Default,Emilia,0,0,0,,My most... precious feeling...
+Dialogue: 0,0:26:46.69,0:26:51.68,Default,Emilia,0,0,0,,I wonder if it's among all these \Nmemories I've been getting back.
+Dialogue: 0,0:26:52.17,0:26:54.17,Default,Emilia,0,0,0,,My most precious feeling...
+Dialogue: 0,0:26:55.28,0:26:57.07,Default,Subaru,0,0,0,,Yeah, I'm sure it is.
+Dialogue: 0,0:26:57.61,0:26:59.34,Default,Subaru,0,0,0,,Your reason to keep walking is there.
+Dialogue: 0,0:27:08.69,0:27:09.35,Default,Emilia,0,0,0,,Yeah.
+Dialogue: 0,0:27:09.81,0:27:14.82,Episode Title,Title,0,0,0,,{\fs40}A Reason to {\c&H6D6D6D&}Be{\c&HFFFFFF&}lieve
+Dialogue: 0,0:27:24.47,0:27:26.29,Default,Subaru,0,0,0,,Hey. Sorry to keep you waiting.
+Dialogue: 0,0:27:26.58,0:27:29.20,Default,Garfiel,0,0,0,,Ain't like I was waitin' for you.
+Dialogue: 0,0:27:29.20,0:27:39.20,Default,,0,0,0,,
+
+
